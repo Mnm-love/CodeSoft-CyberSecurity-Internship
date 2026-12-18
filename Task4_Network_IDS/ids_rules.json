@@ -1,0 +1,45 @@
+{
+  "rules": [
+    {
+      "sid": 1000001,
+      "name": "ICMP Ping / Recon Detected",
+      "protocol": "ICMP",
+      "severity": "LOW",
+      "action": "LOG & ALERT"
+    },
+    {
+      "sid": 1000002,
+      "name": "Unencrypted Telnet/FTP Traffic",
+      "protocol": "TCP",
+      "ports": [
+        21,
+        23
+      ],
+      "severity": "MEDIUM",
+      "action": "ALERT & BLOCK_IP"
+    },
+    {
+      "sid": 1000003,
+      "name": "Suspicious SMB/RDP Probe",
+      "protocol": "TCP",
+      "ports": [
+        445,
+        3389
+      ],
+      "severity": "HIGH",
+      "action": "ALERT & BLOCK_IP"
+    },
+    {
+      "sid": 1000004,
+      "name": "Potential SQLi / Malicious Payload",
+      "protocol": "TCP",
+      "keywords": [
+        "SELECT ",
+        "UNION ",
+        "DROP TABLE"
+      ],
+      "severity": "CRITICAL",
+      "action": "QUARANTINE & ALERT"
+    }
+  ]
+}

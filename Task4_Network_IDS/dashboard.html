@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><meta http-equiv="refresh" content="5">
+<title>NIDS Live Attack Dashboard</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #0b1120; color: #f8fafc; padding: 25px; }
+  .wrap { max-width: 950px; margin: auto; }
+  h1 { color: #38bdf8; }
+  .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; margin-bottom: 20px; }
+  .card { background: #1e293b; padding: 18px; border-radius: 10px; text-align: center; border-top: 4px solid #38bdf8; }
+  .card h2 { margin: 5px 0; font-size: 2rem; }
+  table { width: 100%; border-collapse: collapse; background: #1e293b; border-radius: 8px; overflow: hidden; }
+  th, td { padding: 12px; text-align: left; border-bottom: 1px solid #334155; }
+  th { background: #0f172a; color: #38bdf8; }
+</style></head><body><div class="wrap">
+  <h1>🛡️ Network Intrusion Detection System (NIDS) — Live Dashboard</h1>
+  <p>Auto-refreshes every 5 seconds | Blocked IPs: <b>0</b></p>
+  <div class="cards">
+    <div class="card"><span>LOW</span><h2>15</h2></div>
+    <div class="card" style="border-color:#facc15;"><span>MEDIUM</span><h2>0</h2></div>
+    <div class="card" style="border-color:#fb923c;"><span>HIGH</span><h2>0</h2></div>
+    <div class="card" style="border-color:#ef4444;"><span>CRITICAL</span><h2>0</h2></div>
+  </div>
+  <table><tr><th>Timestamp</th><th>Rule SID</th><th>Severity</th><th>Signature</th><th>Traffic Flow</th></tr><tr><td>2026-12-18 14:42:35</td><td>1000001</td><td><b>LOW</b></td><td>ICMP Ping / Recon Detected</td><td>192.168.1.1 &rarr; 192.168.1.2</td></tr><tr><td>2026-12-18 14:42:35</td><td>1000001</td><td><b>LOW</b></td><td>ICMP Ping / Recon Detected</td><td>192.168.1.2 &rarr; 192.168.1.1</td></tr><tr><td>2026-12-18 14:42:34</td><td>1000001</td><td><b>LOW</b></td><td>ICMP Ping / Recon Detected</td><td>192.168.1.1 &rarr; 192.168.1.2</td></tr><tr><td>2026-12-18 14:42:34</td><td>1000001</td><td><b>LOW</b></td><td>ICMP Ping / Recon Detected</td><td>192.168.1.2 &rarr; 192.168.1.1</td></tr><tr><td>2026-12-18 14:42:33</td><td>1000001</td><td><b>LOW</b></td><td>ICMP Ping / Recon Detected</td><td>192.168.1.1 &rarr; 192.168.1.2</td></tr><tr><td>2026-12-18 14:42:33</td><td>1000001</td><td><b>LOW</b></td><td>ICMP Ping / Recon Detected</td><td>192.168.1.2 &rarr; 192.168.1.1</td></tr><tr><td>2026-12-18 14:42:32</td><td>1000001</td><td><b>LOW</b></td><td>ICMP Ping / Recon Detected</td><td>192.168.1.1 &rarr; 192.168.1.2</td></tr><tr><td>2026-12-18 14:42:32</td><td>1000001</td><td><b>LOW</b></td><td>ICMP Ping / Recon Detected</td><td>192.168.1.2 &rarr; 192.168.1.1</td></tr><tr><td>2026-12-18 14:27:50</td><td>1000001</td><td><b>LOW</b></td><td>ICMP Ping / Recon Detected</td><td>192.168.1.2 &rarr; 199.232.82.172</td></tr><tr><td>2026-12-18 14:27:46</td><td>1000001</td><td><b>LOW</b></td><td>ICMP Ping / Recon Detected</td><td>192.168.1.2 &rarr; 199.232.82.172</td></tr><tr><td>2026-12-18 14:27:42</td><td>1000001</td><td><b>LOW</b></td><td>ICMP Ping / Recon Detected</td><td>192.168.1.2 &rarr; 199.232.82.172</td></tr><tr><td>2026-12-18 14:27:38</td><td>1000001</td><td><b>LOW</b></td><td>ICMP Ping / Recon Detected</td><td>192.168.1.2 &rarr; 199.232.82.172</td></tr><tr><td>2026-12-18 14:27:34</td><td>1000001</td><td><b>LOW</b></td><td>ICMP Ping / Recon Detected</td><td>192.168.1.2 &rarr; 199.232.82.172</td></tr><tr><td>2026-12-18 14:27:30</td><td>1000001</td><td><b>LOW</b></td><td>ICMP Ping / Recon Detected</td><td>192.168.1.2 &rarr; 199.232.82.172</td></tr><tr><td>2026-12-18 14:27:26</td><td>1000001</td><td><b>LOW</b></td><td>ICMP Ping / Recon Detected</td><td>192.168.1.2 &rarr; 199.232.82.172</td></tr></table>
+</div></body></html>

@@ -1,0 +1,83 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Phishing Awareness Training - CodeSoft</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #0f172a; color: #f8fafc; margin: 0; padding: 20px; }
+  .container { max-width: 800px; margin: auto; background: #1e293b; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.4); }
+  h1, h2 { color: #38bdf8; }
+  .card { background: #334155; padding: 15px; border-radius: 8px; margin-bottom: 15px; }
+  .red-flag { color: #f87171; font-weight: bold; }
+  button { background: #38bdf8; color: #0f172a; border: none; padding: 10px 15px; margin: 5px; border-radius: 6px; font-weight: bold; cursor: pointer; }
+  button:hover { background: #7dd3fc; }
+  .feedback { margin-top: 10px; font-weight: bold; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>🛡️ Phishing Awareness & Social Engineering Training</h1>
+  <p><strong>CodeSoft Cyber Security Internship – Task 2</strong></p>
+
+  <div class="card">
+    <h2>1. What is Phishing & Social Engineering?</h2>
+    <p>Phishing is a cyberattack where attackers disguise themselves as trusted entities (banks, IT support, CEOs) to trick victims into revealing passwords, financial data, or installing malware.</p>
+    <ul>
+      <li><span class="red-flag">Urgency & Fear:</span> "Your account will be suspended in 24 hours!"</li>
+      <li><span class="red-flag">Authority:</span> Impersonating executives or government agencies.</li>
+      <li><span class="red-flag">Greed/Curiosity:</span> Fake prize notifications or "leaked salary" attachments.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>2. How to Spot Phishing Emails & Fake Websites</h2>
+    <ul>
+      <li><strong>Mismatched Sender Domain:</strong> Display name says <em>PayPal Support</em>, actual email is <code>support@paypa1-alert.com</code>.</li>
+      <li><strong>Typosquatting URLs:</strong> Lookalike domains like <code>micros0ft-login.com</code> or <code>arnazon.com</code>.</li>
+      <li><strong>Generic Greetings:</strong> Uses "Dear Customer" instead of your real name.</li>
+      <li><strong>Suspicious Attachments:</strong> Unexpected <code>.zip</code>, <code>.exe</code>, or macro-enabled Word files.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>3. Real-World Case Study: 2020 Twitter Spear-Phishing Attack</h2>
+    <p>Attackers used phone spear-phishing (vishing) to trick Twitter employees into entering credentials on a fake internal VPN login page. This allowed attackers to hijack 130 high-profile accounts and steal over $100,000 in Bitcoin within hours.</p>
+  </div>
+
+  <div class="card">
+    <h2>4. Best Practices to Stay Protected</h2>
+    <ul>
+      <li>✅ Always enable <strong>Multi-Factor Authentication (MFA)</strong>.</li>
+      <li>✅ Hover over links to inspect the real destination URL before clicking.</li>
+      <li>✅ Verify urgent financial or gift-card requests via a separate channel (phone call).</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>5. Interactive Phishing Quiz</h2>
+    <p><strong>Question 1:</strong> You get an email from <code>security@g00gle-verify.com</code> saying your account was hacked and you must click a link within 1 hour. What is the biggest red flag?</p>
+    <button onclick="checkQ1(false)">It came from Google Security</button>
+    <button onclick="checkQ1(true)">Typosquatted domain (g00gle) + artificial urgency</button>
+    <p id="q1-res" class="feedback"></p>
+
+    <p><strong>Question 2:</strong> Your CEO emails asking you to urgently buy 5 gift cards for a client and email the codes. What should you do?</p>
+    <button onclick="checkQ2(true)">Call the CEO on their known phone number to verify</button>
+    <button onclick="checkQ2(false)">Reply to the email asking for more details</button>
+    <p id="q2-res" class="feedback"></p>
+  </div>
+</div>
+
+<script>
+function checkQ1(correct) {
+  document.getElementById("q1-res").innerHTML = correct
+    ? "<span style='color:#4ade80'>✅ Correct! Attackers use lookalike domains and urgency to force hasty clicks.</span>"
+    : "<span style='color:#f87171'>❌ Incorrect. Look closely at the zeros in 'g00gle-verify.com'!</span>";
+}
+function checkQ2(correct) {
+  document.getElementById("q2-res").innerHTML = correct
+    ? "<span style='color:#4ade80'>✅ Correct! Always verify unusual requests out-of-band.</span>"
+    : "<span style='color:#f87171'>❌ Incorrect. Replying goes straight back to the attacker.</span>";
+}
+</script>
+</body>
+</html>

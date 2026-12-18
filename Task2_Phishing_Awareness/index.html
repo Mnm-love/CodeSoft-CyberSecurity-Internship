@@ -1,0 +1,102 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CodSoft Cyber Security Course - Phishing & Social Engineering</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="course">
+  <div class="topbar">
+    <span class="brand">🛡️ CODSOFT CYBER ACADEMY • UNIVERSAL SECURITY COURSE</span>
+    <button class="btn" style="background:#475569; margin:0;" onclick="stopAudio()">⏹ Mute Voice</button>
+  </div>
+
+  <div class="tabs">
+    <button class="tab active" onclick="showTopic(0)">Topic 1: How Phishing Works</button>
+    <button class="tab" onclick="showTopic(1)">Topic 2: Vishing Voice Log</button>
+    <button class="tab" onclick="showTopic(2)">Topic 3: Email & SMS Lab</button>
+    <button class="tab" onclick="showTopic(3)">Topic 4: Cross-Gen Safety</button>
+    <button class="tab" onclick="showTopic(4)">Topic 5: Final Exam</button>
+  </div>
+
+  <div class="body">
+    <!-- TOPIC 1 -->
+    <div class="topic active">
+      <h1>Topic 1: How Phishing Attacks Target Every Generation</h1>
+      <p>Whether you are a student, an office employee, or a retired grandparent, attackers use the exact same visual tricks to steal logins and money.</p>
+
+      <div class="anim-stage">
+        <div class="node pulse">🕵️ Attacker<br><small>Fake Bank / IT</small></div>
+        <div class="packet">✉️ Fake Urgent Alert ➔</div>
+        <div class="node">👤 Victim<br><small>Clicks Link</small></div>
+        <div class="packet">🔑 Stolen Login ➔</div>
+        <div class="node pulse">💻 Fake Portal<br><small>Captures Data</small></div>
+      </div>
+
+      <div class="voice-box">
+        <button class="btn" onclick="playVoiceScenario('Alert! Your bank account has been suspended due to unusual login activity. Press 1 or click the link immediately to avoid permanent closure.', 'Notice the panic and deadline! Real banks and government offices never threaten to delete your account within hours or ask for passwords over a link.', 't1-out')">▶ Hear Example + Explanation</button>
+        <div id="t1-out" class="transcript">Click the button above to hear what a phishing alert sounds like, followed by an automatic explanation.</div>
+      </div>
+    </div>
+
+    <!-- TOPIC 2 -->
+    <div class="topic">
+      <h1>Topic 2: Voice Phishing (Vishing) & Phone Scam Logs</h1>
+      <p>Attackers increasingly use phone calls and AI-cloned voices pretending to be tech support, tax officials, or even a family member in trouble.</p>
+
+      <div class="voice-box">
+        <button class="btn" onclick="playVoiceScenario('Hello, this is Microsoft Windows Security Support. Your computer is sending virus alerts to our server. Read me the 6-digit code sent to your phone so I can block the hackers.', 'This is a classic tech-support vishing scam. Never read a 6-digit SMS verification code to anyone on the phone—that code lets them hijack your account!', 't2-out')">▶ Play Tech Support Scam Log</button>
+        <button class="btn" onclick="playVoiceScenario('Hi, this is your CEO. I am stuck in a confidential client meeting and need you to buy four 100-dollar gift cards right now and text me the codes.', 'Executives never ask staff to buy gift cards via urgent texts or emails. Always call their known phone number directly to verify.', 't2-out')">▶ Play Executive / Family Scam Log</button>
+        <div id="t2-out" class="transcript">Select either voice log above to listen to the scam script and hear the security explanation right after.</div>
+      </div>
+    </div>
+    <!-- TOPIC 3 -->
+    <div class="topic">
+      <h1>Topic 3: Interactive Email & Website Inspection Lab</h1>
+      <p id="clue-msg">Red Flags Found: <b>0 / 4</b> — Click directly on the 4 suspicious parts of the message below:</p>
+      <div class="email-box">
+        <p><b>From:</b> National Bank Security &lt;<span class="clue" onclick="spotClue(this, 'Lookalike domain: bank-secure-update.net is NOT the real bank!')">support@bank-secure-update.net</span>&gt;</p>
+        <p><b>Subject:</b> <span class="clue" onclick="spotClue(this, 'Artificial urgency tries to stop you from thinking clearly.')">FINAL WARNING: Account Frozen in 60 Minutes!</span></p><hr>
+        <p><span class="clue" onclick="spotClue(this, 'Generic greeting instead of your real full name.')">Dear Valued Account Holder,</span></p>
+        <p>Click here to verify your PIN and password: <span class="clue" onclick="spotClue(this, 'Unencrypted HTTP raw IP address instead of a real domain!')">http://198.51.100</span></p>
+      </div>
+    </div>
+
+    <!-- TOPIC 4 -->
+    <div class="topic">
+      <h1>Topic 4: Practical Safety Habits for All Ages</h1>
+      <div class="grid">
+        <div class="card"><h3>👶 For Students & Young Adults</h3><ul><li>Watch out for fake job offers, free gaming skins, and QR code scams (Quishing).</li><li>Never reuse the same password across social media and email.</li></ul></div>
+        <div class="card"><h3>💼 For Working Professionals</h3><ul><li>Double-check sender domains on invoices and HR attachments.</li><li>Use a Password Manager—it will not auto-fill on fake websites.</li></ul></div>
+        <div class="card"><h3>👵 For Parents & Seniors</h3><ul><li>Hang up immediately on callers demanding gift cards, wire transfers, or remote computer access.</li><li>Keep a written list of real bank & family phone numbers to call back directly.</li></ul></div>
+        <div class="card"><h3>🛡️ Universal Golden Rules</h3><ul><li>Turn on Multi-Factor Authentication (MFA).</li><li>Pause for 10 seconds whenever a message creates fear or urgency.</li></ul></div>
+      </div>
+    </div>
+
+    <!-- TOPIC 5 -->
+    <div class="topic">
+      <h1>Topic 5: Course Completion Assessment</h1>
+      <p id="qscore" style="font-weight:bold; color:#0284c7;">Course Exam Score: 0 / 3</p>
+      <p><b>1. Someone calls claiming to be from Tech Support and asks for a 6-digit code texted to your phone. What should you do?</b></p>
+      <button class="opt" onclick="checkQuiz(1, true)">A) Hang up immediately—never share 6-digit verification codes</button>
+      <button class="opt" onclick="checkQuiz(1, false)">B) Read them the code so they can fix your computer</button><div id="qfb1"></div>
+
+      <p><b>2. Which part of https://user-check.net is the real website you are visiting?</b></p>
+      <button class="opt" onclick="checkQuiz(2, false)">A) paypal.com</button>
+      <button class="opt" onclick="checkQuiz(2, true)">B) user-check.net</button><div id="qfb2"></div>
+
+      <p><b>3. What is the best first step when an email threatens to lock your account in 1 hour?</b></p>
+      <button class="opt" onclick="checkQuiz(3, true)">A) Pause, do not click the link, and open the official app or bookmark separately</button>
+      <button class="opt" onclick="checkQuiz(3, false)">B) Click the link quickly before the timer runs out</button><div id="qfb3"></div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <button class="btn" onclick="if(currentTopic>0) showTopic(currentTopic-1)">⬅ Previous Topic</button>
+    <button class="btn" onclick="if(currentTopic<4) showTopic(currentTopic+1)">Next Topic ➡</button>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

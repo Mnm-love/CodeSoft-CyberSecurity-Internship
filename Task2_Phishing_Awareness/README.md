@@ -1,15 +1,36 @@
 # Task 2: Universal Phishing & Social Engineering Course
 
-Interactive multi-topic course featuring CSS attack animations, simulated vishing voice logs with distinct tones, an interactive email inspection lab, and a scored exam with voice feedback.
+An interactive, browser-based course that teaches people how to recognize and respond to phishing, voice phishing (vishing), and social engineering.
 
-## Launch the course
+## Live Demo
 
-The interactive course will be available at [this GitHub Pages link](https://mnm-love.github.io/CodeSoft-CyberSecurity-Internship/Task2_Phishing_Awareness/) after Pages is enabled and the deployment workflow succeeds. A repository administrator must go to **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**, then run the **Deploy static site to GitHub Pages** workflow in the Actions tab.
+[**Try the interactive course here**](https://mnm-love.github.io/CodeSoft-CyberSecurity-Internship/Task2_Phishing_Awareness/)
 
-GitHub's file preview does not run `index.html` interactively. To run the course locally, start a server from this folder:
+The demo is hosted with GitHub Pages and opens the course directly in your browser.
+
+## Highlights
+
+- Animated overview of a typical phishing attack
+- Simulated scam voice logs with two voice settings
+- Spoken transcript and instructor explanation
+- Interactive email inspection lab with four red flags
+- Practical guidance for students, professionals, parents, and seniors
+- A scored final assessment with spoken feedback
+
+## Run Locally
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Then visit `http://localhost:8000/`.
+Then open <http://localhost:8000>.
+
+## Browser Notes
+
+Use a modern browser that supports the Web Speech API. Available voices depend on the operating system and browser. Audio can be muted with the **Mute Voice** button.
+
+## Files
+
+- `index.html` - course structure and activity content
+- `style.css` - layout and visual states
+- `script.js` - navigation, voice playback, lab, and quiz behavior

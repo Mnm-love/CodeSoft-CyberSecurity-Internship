@@ -9,9 +9,9 @@ Completed tasks for the **CodeSoft Cyber Security Internship**:
 
 ## Launch Task 2
 
-[Open the interactive Phishing & Social Engineering course](https://mnm-love.github.io/CodeSoft-CyberSecurity-Internship/Task2_Phishing_Awareness/)
+The interactive course will be available at [this GitHub Pages link](https://mnm-love.github.io/CodeSoft-CyberSecurity-Internship/Task2_Phishing_Awareness/) after Pages is enabled and the deployment workflow succeeds. To enable it, a repository administrator must go to **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. Then run the **Deploy static site to GitHub Pages** workflow in the Actions tab.
 
-The course is served by GitHub Pages after the deployment workflow completes. GitHub's file preview does not run HTML interactively. To run it locally, clone this repository, then run:
+GitHub's file preview does not run HTML interactively. To run the course locally, clone this repository, then run:
 
 ```bash
 cd Task2_Phishing_Awareness

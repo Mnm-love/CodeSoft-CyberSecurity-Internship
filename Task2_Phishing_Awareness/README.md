@@ -5,7 +5,7 @@ Interactive multi-topic course featuring CSS attack animations, simulated vishin
 
 [Open the interactive HTML course](https://mnm-love.github.io/CodeSoft-CyberSecurity-Internship/Task2_Phishing_Awareness/)
 
-You can also open `index.html` directly from this repository or serve the folder locally:
+You can also open [`index.html`](./index.html) directly from this repository or serve the folder locally:
 
 ```bash
 cd Task2_Phishing_Awareness

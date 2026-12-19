@@ -10,3 +10,5 @@ Completed tasks for the **CodeSoft Cyber Security Internship**:
 ## Launch Task 2
 
 [Open the interactive Phishing & Social Engineering course](https://mnm-love.github.io/CodeSoft-CyberSecurity-Internship/Task2_Phishing_Awareness/)
+
+If the hosted link is not available yet, clone the repository and open `Task2_Phishing_Awareness/index.html` in a browser.
